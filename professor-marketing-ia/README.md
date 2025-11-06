@@ -1,73 +1,96 @@
-# React + TypeScript + Vite
+# Site Professor Marketing Digital & IA
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Site profissional para professor especialista em Marketing Digital e Inteligência Artificial aplicada a negócios.
 
-Currently, two official plugins are available:
+## 🚀 Stack Tecnológico
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **React 18** com **TypeScript**
+- **Vite** - Build tool
+- **Tailwind CSS** - Estilização
+- **Framer Motion** - Animações
+- **React Router DOM** - Navegação
+- **React Hook Form + Zod** - Formulários e validação
+- **Lucide React** - Ícones
 
-## React Compiler
+## 📋 Estrutura do Projeto
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```
+src/
+├── components/
+│   ├── layout/          # Header, Footer
+│   └── ui/              # Componentes reutilizáveis
+├── pages/               # Páginas da aplicação
+├── data/                # Dados mock
+└── lib/                 # Utilitários
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 🎨 Páginas
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+1. **Home** - Hero section, serviços, últimos artigos
+2. **Sobre** - Biografia, expertise, formação
+3. **Cursos** - Grid de cursos disponíveis
+4. **Palestras** - Temas de palestras corporativas
+5. **Blog** - Artigos com busca e filtros
+6. **Consultoria** - Processo e áreas de atuação
+7. **Contato** - Formulário validado
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 🛠️ Comandos
+
+```bash
+# Instalar dependências
+npm install
+
+# Rodar em desenvolvimento
+npm run dev
+
+# Build para produção
+npm run build
+
+# Preview do build
+npm run preview
 ```
+
+## 🎯 Features
+
+- ✅ Design responsivo mobile-first
+- ✅ Animações sutis com Framer Motion
+- ✅ Navegação com scroll suave
+- ✅ Formulário de contato validado
+- ✅ Sistema de busca e filtros no blog
+- ✅ Componentes reutilizáveis
+- ✅ TypeScript para type safety
+- ✅ SEO otimizado
+
+## 🎨 Design System
+
+**Cores:**
+- Primária: `slate-900` (#0f172a)
+- Secundária: `blue-600` (#2563eb)
+- Destaque: `orange-500` (#f97316)
+
+**Tipografia:**
+- Font: Inter (Google Fonts)
+- Headings: font-bold, tracking-tight
+- Body: leading-relaxed
+
+## 📱 Responsividade
+
+Breakpoints Tailwind CSS:
+- sm: 640px
+- md: 768px
+- lg: 1024px
+- xl: 1280px
+- 2xl: 1536px
+
+## 🚀 Deploy
+
+O projeto está pronto para deploy em qualquer plataforma que suporte aplicações React:
+
+- Vercel
+- Netlify
+- GitHub Pages
+- etc.
+
+## 📄 Licença
+
+© 2025 Prof. Marketing & IA
